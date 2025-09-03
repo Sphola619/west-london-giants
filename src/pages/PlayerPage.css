@@ -1,0 +1,21 @@
+.player-page {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .player-page h1 {
+    color: black; /* Consistent with your request */
+  }
+  
+  .player-image {
+    width: 200px; /* Smaller image width */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 8px; /* Optional: round corners for aesthetics */
+    margin: 10px 0; /* Optional: add spacing */
+  }
+  
+  .player-page p {
+    color: black; /* Consistent with your request */
+    font-weight: bold;
+    margin: 5px 0; /* Optional: add spacing between paragraphs */
+  }

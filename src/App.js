@@ -1,53 +1,37 @@
-import React from "react";
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import React from "react"; // Import React
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom"; // Import routing components
 // Importing reusable components
-import Header from "./components/Header";
-import Footer from "./components/Footer";
+import Header from "./components/Header"; // Import Header component
 // Importing pages for routing
-import LandingPage from "./pages/LandingPage";
-import ProductsPage from "./pages/ProductsPage";
-import CartPage from "./pages/CartPage";
-import HelpPage from "./pages/HelpPage";
-import RegisterLogin from "./components/RegisterLogin";
-import AboutUs from "./pages/AboutUs";
-import ExtraServices from "./pages/ExtraServices";
-import "./App.css"; // Global CSS for styling the application
+import HomePage from "./pages/HomePage"; // Import HomePage component
+import SquadPage from "./pages/SquadPage"; // Import SquadPage component
+import HistoryPage from "./pages/HistoryPage"; // Import HistoryPage component
+import CabinetPage from "./pages/CabinetPage"; // Import CabinetPage component
+import PlayerPage from "./pages/PlayerPage"; // Import PlayerPage component
+import TrophyPage from "./pages/TrophyPage"; // Import TrophyPage component
+import "./App.css"; // Import global CSS for styling
 
 function App() {
   return (
-    <Router>
+    <Router> {/* Enable client-side routing */}
       {/* Top-level container for the application */}
-      <div className="app">
+      <div className="app-container">
         <Header /> {/* Displays the navigation bar at the top */}
-        
-        {/* Defines the routes for different pages */}
-        <Routes>
-          {/* Home route: Displays the landing page */}
-          <Route path="/" element={<LandingPage />} />
-          
-          {/* Products route: Displays the products page */}
-          <Route path="/products" element={<ProductsPage />} />
-          
-          {/* Cart route: Displays the cart page */}
-          <Route path="/cart" element={<CartPage />} />
-          
-          {/* Help route: Displays the help page */}
-          <Route path="/help" element={<HelpPage />} />
-          
-          {/* Register/Login route: Displays the register/login form */}
-          <Route path="/register-login" element={<RegisterLogin />} />
-          
-          {/* About Us route: Displays information about the store */}
-          <Route path="/about-us" element={<AboutUs />} />
-          
-          {/* Extra Services route: Displays additional services offered */}
-          <Route path="/extra-services" element={<ExtraServices />} />
-        </Routes>
-        
-        <Footer /> {/* Displays the footer at the bottom */}
+
+        {/* Main content expands and pushes footer down */}
+        <main className="main-content">
+          <Routes> {/* Define application routes */}
+            <Route path="/" element={<HomePage />} /> {/* Home route */}
+            <Route path="/products" element={<SquadPage />} /> {/* Squad page route */}
+            <Route path="/player/:id" element={<PlayerPage />} /> {/* Dynamic player page route */}
+            <Route path="/cart" element={<HistoryPage />} /> {/* History page route */}
+            <Route path="/help" element={<CabinetPage />} /> {/* Cabinet page route */}
+            <Route path="/trophy/:id" element={<TrophyPage />} /> {/* Dynamic trophy details route */}
+          </Routes>
+        </main>
       </div>
     </Router>
   );
 }
 
-export default App; // Exports the App component as the default export
+export default App; // Export App component as default

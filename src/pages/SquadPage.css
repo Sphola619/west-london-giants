@@ -1,0 +1,55 @@
+.products-page {
+  padding: 20px;
+  text-align: center;
+}
+
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); /* Responsive grid */
+  gap: 20px;
+  justify-content: center;
+  margin-top: 20px;
+}
+
+.product-card-link {
+  text-decoration: none; /* Remove underline from the Link */
+  color: inherit; /* Inherit color to avoid overriding child elements */
+}
+
+.product-card {
+  overflow: hidden; /* Ensures the image doesn't overflow */
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease; /* Smooth animation */
+}
+
+.product-card:hover {
+  transform: scale(1.05); /* Slight zoom effect */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Add shadow on hover */
+}
+
+.product-card img {
+  width: 100%; /* Fills the card width */
+  height: 350px; /* Increased height to reduce cropping and show heads */
+  object-fit: cover; /* Crops to fill, preserving aspect ratio */
+  object-position: 50% 30%; /* Shifts focus down to target heads; adjust as needed */
+  border-radius: 8px 8px 0 0; /* Rounds top corners of the image */
+}
+
+.product-card:hover img {
+  transform: scale(1.1); /* Zoom the image slightly on hover */
+}
+
+.products-page h1 {
+  color: blue; /* Changed from blue to black for the title */
+}
+
+.product-card h3 {
+  color: black; /* Changed from blue to black for player names */
+  margin: 5px 0; /* Optional: Add spacing for readability */
+}
+
+.product-card p {
+  color: blue; /* Changed from blue to black for category numbers */
+  font-weight: bold;
+}

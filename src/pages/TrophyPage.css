@@ -1,0 +1,31 @@
+.trophy-page {
+    padding: 20px;
+    text-align: center;
+  }
+  
+  .trophy-page h1 {
+    color: black;
+  }
+  
+  .trophy-image {
+    width: 200px; /* Smaller image width */
+    height: auto; /* Maintain aspect ratio */
+    border-radius: 8px; /* Optional: round corners */
+    margin: 10px 0; /* Optional: add spacing */
+  }
+  
+  .trophy-page p {
+    color: black;
+    font-weight: bold;
+    margin: 5px 0;
+  }
+  
+  .trophy-page ul {
+    list-style-type: none; /* Remove default bullets */
+    padding: 0;
+  }
+  
+  .trophy-page li {
+    color: black;
+    margin: 5px 0;
+  }

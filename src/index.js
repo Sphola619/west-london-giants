@@ -1,13 +1,14 @@
 import React from "react";
-import ReactDOM from "react-dom/client"; // Import the createRoot API
-import { Provider } from "react-redux";
-import store from "./redux/store";
+import ReactDOM from "react-dom/client";
 import App from "./App";
 import "./index.css";
 
-const root = ReactDOM.createRoot(document.getElementById("root")); // Create the root
+// Create the root element
+const root = ReactDOM.createRoot(document.getElementById("root"));
+
+// Render the app
 root.render(
-  <Provider store={store}>
+  <React.StrictMode>
     <App />
-  </Provider>
+  </React.StrictMode>
 );

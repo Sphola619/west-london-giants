@@ -6,15 +6,13 @@ function Header() {
   return (
     <nav className="header">
       <div className="logo">
-        <span style={{ color: "gold" }}>Active</span>
-        <span style={{ color: "gold" }}>Nation</span>
+        <span style={{ color: "white" }}>West London Giants</span>
       </div>
       <div className="nav-links">
-        <NavLink to="/" className="nav-link">Landing</NavLink>
-        <NavLink to="/products" className="nav-link">Products</NavLink>
-        <NavLink to="/cart" className="nav-link">Cart</NavLink>
-        <NavLink to="/help" className="nav-link">Need Help?</NavLink>
-        <NavLink to="/register-login" className="nav-link">Register/Login</NavLink>
+        <NavLink to="/" className="nav-link">Home</NavLink>
+        <NavLink to="/products" className="nav-link">Players</NavLink>
+        <NavLink to="/cart" className="nav-link">History</NavLink>
+        <NavLink to="/help" className="nav-link">Trophies</NavLink>
       </div>
     </nav>
   );
